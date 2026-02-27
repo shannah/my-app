@@ -7,13 +7,13 @@
   "main": "index.js",
   "preferGlobal": true,
   "repository": "",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "jdeploy": {
     "jdk": false,
     "javaVersion": "25",
     "jar": "target/my-app-1.0-SNAPSHOT.jar",
     "javafx": false,
-    "title": "true",
+    "title": "My Application",
     "buildCommand": [
       "./mvnw",
       "package"
